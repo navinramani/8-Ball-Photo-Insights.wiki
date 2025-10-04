@@ -5,11 +5,14 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 # 2. Mockup
 
 ### 1). On this page, users can upload an image by clicking the Upload button, or insert an image URL.
-![UploadPage](https://github.com/user-attachments/assets/3f190286-66b0-45ad-8d22-312738b6e8fd)
+
+![BeforeUpload](https://github.com/user-attachments/assets/941fece1-2912-43f1-8e11-262083862e48)
+
 
 ### 2). After uploading, the selected image will be displayed as shown below. Users can then click the Analyze button to begin processing.
 
-![AfterUploadImage](https://github.com/user-attachments/assets/5258ba95-4467-49b1-8eeb-bbf6358fb585)
+![AfterUpload](https://github.com/user-attachments/assets/69eb33a6-c463-49b5-9c3e-76433ee98e34)
+
 
 ### 3).While the system is analyzing the image, the page will look like this:
 
