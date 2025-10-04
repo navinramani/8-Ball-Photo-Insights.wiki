@@ -28,4 +28,63 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 ![VintageVision](https://github.com/user-attachments/assets/6128d0c9-15ca-4847-90cb-6a73f148034d)
 
 # 4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
-[VintageVision_FC.docx](https://github.com/user-attachments/files/22703941/VintageVision_FC.docx)
+### Flow Control Structure
+
+1.  Start
+    
+    *   Check user access to the application.
+        
+2.  Upload Image
+    
+    *   Options:
+        
+        *   Select Image Button
+            
+        *   Insert Image URL
+            
+        *   Connect to Google/Pinterest Account
+            
+    *   After the user's choice, the following actions can occur:
+        
+        *   Image Uploaded: Display uploaded image.
+            
+        *   Invalid Input: Return to step 2 for the user to try again.
+            
+3.  Display Uploaded Image
+    
+    *   Action: Show the selected image on the page.
+        
+4.  Click Analyze Button
+    
+    *   Decision Point:
+        
+        *   If the user clicks "Analyze":
+            
+            *   Proceed to process the image.
+                
+        *   If not clicked, remain on the current screen.
+            
+5.  Process Photo
+    
+    *   Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
+        
+6.  Display Analysis Results
+    
+    *   Results Format:
+        
+        *   Era
+            
+        *   Style Tags
+            
+        *   Top-3 Candidates
+            
+        *   Shopping Tips
+            
+7.  Store Analysis Data
+    
+    *   Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
+        
+8.  End
+    
+    *   Return to step 2 for further analysis or close the application.
+
