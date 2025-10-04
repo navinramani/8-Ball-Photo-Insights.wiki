@@ -4,7 +4,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 # 2. Mockup
 
-### 1). On this page, users can upload an image by clicking the Upload button, or insert an image URL.
+### 1). On this page, users can upload an image by clicking the select image button, or insert an image URL.
 
 ![BeforeUpload](https://github.com/user-attachments/assets/941fece1-2912-43f1-8e11-262083862e48)
 
