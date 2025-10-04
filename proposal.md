@@ -28,3 +28,4 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 ![VintageVision](https://github.com/user-attachments/assets/6128d0c9-15ca-4847-90cb-6a73f148034d)
 
 # 4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
+[VintageVision_FC.docx](https://github.com/user-attachments/files/22703941/VintageVision_FC.docx)
