@@ -24,8 +24,8 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 
 # 3. System Diagram
+![5152343172192078692](https://github.com/user-attachments/assets/6106f764-5aea-4f61-b867-21fe8a8c5b8d)
 
-![VintageVision](https://github.com/user-attachments/assets/6128d0c9-15ca-4847-90cb-6a73f148034d)
 
 # 4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
 ### Flow Control Structure
