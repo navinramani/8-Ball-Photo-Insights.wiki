@@ -4,23 +4,32 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 # 2. Mockup
 
-### 1). On this page, users can upload an image by clicking the select image button, insert an image URL or connect to Google/Pinterest user account.
+### 1). On this home page, user can click the "Try it now " button which lead user to the dashboard(after sign in).
 
-![BeforeUpload](https://github.com/user-attachments/assets/941fece1-2912-43f1-8e11-262083862e48)
+![Home](https://github.com/user-attachments/assets/2bd32162-b25c-458a-8cc7-af9359def05f)
+
+### 2). Here is where user to sigin and create account.
+
+![sigin_page](https://github.com/user-attachments/assets/9d9f1510-83ad-4e28-8ab5-980e81dc4a01)
 
 
-### 2). After uploading, the selected image will be displayed as shown below. Users can then click the Analyze button to begin processing.
+### 3).This is the dashbaord page, where user can see the image they upload before, and also a "New Vintage" button which used to navigate to the upload image page.
 
-![AfterUpload](https://github.com/user-attachments/assets/69eb33a6-c463-49b5-9c3e-76433ee98e34)
+<img width="1897" height="1208" alt="image" src="https://github.com/user-attachments/assets/86096c53-82cd-4d33-a534-30315adf6ec6" />
 
 
-### 3).While the system is analyzing the image, the page will look like this:
+### 4).Here is where user to select their image, they can choose from Pinterest or Google Photos, the right side can preview the image they selected.
 
-![Analyzing](https://github.com/user-attachments/assets/4129371c-eaeb-40e3-859c-f48ed9c23871)
+<img width="1848" height="1211" alt="image" src="https://github.com/user-attachments/assets/d9d193da-1183-4448-9b56-a112997d229e" />
 
-### 4). Finally, the analysis results will be displayed in the following format, including:era, style tags, top-3 candidates, shopping tips...
+### 5). Here is the result page. In this page, it will output the reuslt from Vision API and Gemini. First we will check the image url in user' history or not. If not, we will feed the image to Vision API, we will get the information "labels". And then we will feed the output from Vision API to Google Gemini. Gemini can tell us the era shopping tips... 
 
-![Resultjpg](https://github.com/user-attachments/assets/959baa94-5521-4a2b-a2c3-682fa64da59d)
+
+<img width="1905" height="1222" alt="image" src="https://github.com/user-attachments/assets/e850a2ce-3ade-44dc-a66b-2ae03a46d47a" />
+
+<img width="1841" height="1187" alt="image" src="https://github.com/user-attachments/assets/9a0f7ca8-7b58-4036-8ba6-c554de71a116" />
+
+
 
 
 # 3. System Diagram
