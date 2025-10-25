@@ -23,9 +23,10 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 ### 4). Here is the result page. In this page, it will output the reuslt from Vision API and Gemini. First we will check the image url in user' history or not. If not, we will feed the image to Vision API. And then we will feed the output from Vision API to Google Gemini. Gemini can tell us the era shopping tips... 
 
 
-<img width="1905" height="1222" alt="image" src="https://github.com/user-attachments/assets/e850a2ce-3ade-44dc-a66b-2ae03a46d47a" />
+<img width="1833" height="1216" alt="image" src="https://github.com/user-attachments/assets/4c4c9657-8563-4270-afc2-02f8603ae9be" />
 
-<img width="1841" height="1187" alt="image" src="https://github.com/user-attachments/assets/9a0f7ca8-7b58-4036-8ba6-c554de71a116" />
+<img width="1845" height="1206" alt="image" src="https://github.com/user-attachments/assets/527f1e4d-376c-4676-a631-03e5d8b73949" />
+
 
 
 
